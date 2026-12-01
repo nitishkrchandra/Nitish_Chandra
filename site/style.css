@@ -27,7 +27,7 @@
 .blog-post-header h1 { font: 400 clamp(2.1rem,3.8vw,3.1rem)/1.17 var(--serif); letter-spacing: -.025em; margin: 0 0 17px; }
 .blog-post-deck { font: 400 17px/1.68 var(--sans); color: #4c6474; max-width: 710px; margin: 0; }
 .blog-prose { max-width: 720px; font: 400 16px/1.87 var(--sans); letter-spacing: 0; color: var(--body); }
-.blog-prose > p { text-align: justify; text-align-last: left; hyphens: auto; -webkit-hyphens: auto; overflow-wrap: break-word; margin-bottom: 23px; }
+.blog-prose > p { text-align: justify; text-align-last: left; hyphens: manual; -webkit-hyphens: manual; overflow-wrap: break-word; margin-bottom: 23px; }
 .blog-prose h2 { text-align: left; margin: 42px 0 16px; font: 400 26px/1.32 var(--serif); letter-spacing: -.012em; color: var(--ink); }
 .blog-prose ul,.blog-prose ol { padding-left: 25px; margin: 0 0 24px; }
 .blog-prose li { line-height: 1.78; margin-bottom: 11px; }
