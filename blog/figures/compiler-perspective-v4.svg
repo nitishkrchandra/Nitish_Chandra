@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="286" viewBox="0 0 760 286" role="img" aria-labelledby="title desc"><title id="title">Architecture-aware compilation workflow</title><desc id="desc">Four connected stages from logical program through code-aware instructions, resource planning and evaluation.</desc><defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#526c7c"/></marker><style>text{font-family:Arial,Helvetica,sans-serif;fill:#213e50}.title{font-size:24px;font-weight:600}.sub{font-size:19px;fill:#4f6878}.note{font-size:17px;fill:#526c7c}.module{stroke:#a9c0ce;stroke-width:1.6;fill:#edf4f7}.alt{stroke:#a3c2b6;stroke-width:1.6;fill:#edf5f1}.wire{stroke:#526c7c;stroke-width:2.6;fill:none}.remote{stroke:#a96b56;stroke-width:3;stroke-dasharray:8 6;fill:none}.arrow{stroke:#526c7c;stroke-width:2.4;fill:none;marker-end:url(#a)}.node{fill:#497c96}.check{fill:#fff;stroke:#a96b56;stroke-width:2.4}</style></defs><rect width="760" height="286" fill="#fff"/>
+<rect x="26" y="22" width="312" height="94" rx="10" class="module"/><rect x="422" y="22" width="312" height="94" rx="10" class="module"/>
+<rect x="422" y="170" width="312" height="94" rx="10" class="alt"/><rect x="26" y="170" width="312" height="94" rx="10" class="alt"/>
+<text x="182" y="59" class="title" text-anchor="middle">Logical program</text><text x="182" y="87" class="sub" text-anchor="middle">Algorithm and dependencies</text>
+<text x="578" y="59" class="title" text-anchor="middle">Logical instructions</text><text x="578" y="87" class="sub" text-anchor="middle">Code-specific implementation</text>
+<text x="578" y="207" class="title" text-anchor="middle">Execution planning</text><text x="578" y="235" class="sub" text-anchor="middle">Placement and scheduling</text>
+<text x="182" y="207" class="title" text-anchor="middle">System evaluation</text><text x="182" y="235" class="sub" text-anchor="middle">Reliability, time, resources</text>
+<path d="M338 69H416M578 116V164M422 217H344" class="arrow"/>
+<path d="M182 170V143H578V122" stroke="#526c7c" stroke-width="2" stroke-dasharray="6 5" fill="none" marker-end="url(#a)"/>
+<rect x="319" y="129" width="122" height="29" fill="#fff"/><text x="380" y="149" class="note" text-anchor="middle">Feedback</text>
+</svg>
