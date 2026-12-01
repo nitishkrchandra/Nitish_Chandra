@@ -4,197 +4,70 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{.header,.profile,footer{display:none}.layout{display:block;padding:0}.intro{padding-bottom:10px}body{background:white;color:#111}.section{break-inside:avoid}a{color:#111}}
 
-/* Research blog: isolated styles, existing website design unchanged */
-.blog-heading{padding-bottom:26px}.blog-list{display:block}.blog-entry{display:grid;grid-template-columns:37px minmax(0,1fr);gap:16px;padding:27px 0;border-bottom:1px solid var(--line)}.blog-entry:last-child{border:0}.blog-index{font:24px var(--serif);color:#7d9aac;line-height:1.3}.blog-meta,.blog-post-meta{font-size:11px;font-weight:700;color:#6c8696;text-transform:uppercase;letter-spacing:.045em;margin:0 0 10px}.blog-entry h2{font:400 26px/1.28 var(--serif);margin:0 0 10px}.blog-entry h2 a{color:var(--ink)}.blog-entry h2 a:hover{color:var(--blue)}.blog-entry p:not(.blog-meta){font-size:14px;line-height:1.72;margin-bottom:11px}.blog-action{font-size:12px;font-weight:700}.blog-note{padding:23px 0 0;border-top:1px solid var(--line)}.blog-note p{font-size:12.5px}.blog-post-back{display:inline-block;font-size:13px;font-weight:700;margin-bottom:26px}.blog-post-header{border-bottom:1px solid var(--line);padding-bottom:27px;margin-bottom:28px}.blog-post-header h1{font-size:clamp(2.25rem,4vw,3.15rem);margin:0 0 16px;line-height:1.17}.blog-post-deck{font-size:17px;line-height:1.73;color:#506775;margin:0}.blog-prose{max-width:720px;font-size:15.5px;line-height:1.85}.blog-prose p{margin-bottom:21px}.blog-prose h2{font:400 27px/1.3 var(--serif);margin:37px 0 14px}.blog-prose li{margin-bottom:12px}.blog-prose ul,.blog-prose ol{padding-left:23px;margin-bottom:22px}.blog-prose code{font-size:13px;padding:2px 5px;color:#244d67;border-radius:3px;background:#edf4f7}.blog-prose .cite-note{font-weight:700;font-size:12px;white-space:nowrap}.blog-steps{background:#f0f5f7;border-left:2px solid #86a7b9;padding:16px 20px;margin:23px 0 29px}.blog-steps>div{display:grid;grid-template-columns:32px 1fr;gap:8px;padding:10px 0;border-bottom:1px solid #dce7ec}.blog-steps>div:last-child{border:0}.blog-steps span{font-size:12px;font-weight:700;color:#58819a}.blog-steps p{font-size:13px;line-height:1.6;margin:0}.blog-refs{border-top:1px solid var(--line);margin:42px 0 20px;padding-top:25px}.blog-refs h2{font-size:24px}.blog-refs ol{padding-left:26px}.blog-refs li{font-size:12.5px;line-height:1.72;margin-bottom:12px;overflow-wrap:anywhere}.blog-next{border-top:1px solid var(--line);padding:22px 0 45px;display:flex;justify-content:space-between;gap:18px;font-size:13px;font-weight:700}.blog-disclaimer{font-size:12px;color:#6e8390;padding:4px 0 11px}
-@media(max-width:700px){.blog-entry{grid-template-columns:25px 1fr;gap:10px;padding:24px 0}.blog-entry h2{font-size:23px}.blog-post-header h1{font-size:34px}.blog-post-deck{font-size:15.5px}.blog-prose{font-size:15px}.blog-prose h2{font-size:24px}.blog-steps{padding:12px 14px}.blog-next{display:block}.blog-next a{display:block;margin-bottom:10px}}
-
-/* Long-form research essays: reading comfort and responsive equations */
-.blog-prose{font-size:16px;line-height:1.84;max-width:690px;letter-spacing:.001em}
-.blog-prose h2{font-size:26px;line-height:1.35;margin-top:43px;margin-bottom:17px}
-.blog-prose p{margin-bottom:22px}
-.blog-prose li{line-height:1.78;margin-bottom:11px}
-.blog-prose .blog-math{font-family:Georgia,"Times New Roman",serif;font-size:1.06em;white-space:normal;color:#233f53}
-.blog-equation{border:1px solid #dbe6eb;border-left:3px solid #6f99af;border-radius:3px;background:#f5f8fa;padding:19px 21px;margin:25px 0 27px;overflow-x:auto}
-.blog-equation .eq-line{display:block;text-align:center;font-family:Georgia,"Times New Roman",serif;font-size:1.18rem;color:#1d3e55;line-height:1.7;white-space:nowrap;padding:5px 0 9px}
-.blog-equation .eq-caption{display:block;color:#607786;font-size:12.5px;line-height:1.6;text-align:left;border-top:1px solid #dfe9ed;padding-top:11px}
-.blog-prose .cite-note{font-size:12px;font-family:var(--sans);font-weight:700;white-space:nowrap}
-.blog-refs li{line-height:1.85;margin-bottom:13px}
-.blog-post-header{margin-bottom:37px}
-.blog-post-deck{line-height:1.75;max-width:680px}
-@media(max-width:700px){.blog-prose{font-size:15.5px;line-height:1.78}.blog-prose h2{font-size:24px;margin-top:36px}.blog-equation{padding:15px 13px}.blog-equation .eq-line{font-size:1.04rem}.blog-equation .eq-caption{font-size:12px}}
-
-/* Native MathML and responsive academic figures; scoped to blog articles */
-.blog-prose{max-width:690px;font-size:16px;line-height:1.84}
-.blog-prose h2{margin-top:40px;margin-bottom:17px;line-height:1.34}
-.blog-prose p{margin-bottom:21px}
-.blog-visual,.math-typeset{margin:27px 0 30px;max-width:100%}
-.blog-visual{border:1px solid #dce7ed;border-radius:5px;background:#f8fafb;padding:18px 16px 12px}
-.blog-visual svg{display:block;width:100%;height:auto;max-height:290px}
-.blog-visual figcaption,.math-typeset figcaption{font-size:12.5px;line-height:1.6;color:#667e8d;margin:12px 0 0}
-.math-typeset{background:#f3f7f9;border:1px solid #dce7ed;border-left:3px solid #7a9fb3;border-radius:4px;padding:19px 18px 17px;overflow-x:auto}
-.math-typeset math{font-family:STIX Two Math,Latin Modern Math,Cambria Math,serif;font-size:1.23em;color:#183b52;min-width:max-content;max-width:100%;margin:0 auto}
-.math-typeset figcaption{border-top:1px solid #d9e6ec;padding-top:11px}
-.blog-prose .blog-math{font-family:Georgia,serif;color:#29475c}
-.blog-refs{margin-top:48px}
-@media(max-width:700px){.blog-prose{font-size:15.5px;line-height:1.78}.math-typeset{padding:15px 12px}.math-typeset math{font-size:1.06em}.blog-visual{padding:12px 10px}.blog-visual figcaption,.math-typeset figcaption{font-size:12px}}
-
-
-/* Final blog reading polish: justified prose, restrained display mathematics. */
-.blog-post { max-width: 735px; margin-left: auto; margin-right: auto; }
-.blog-post-header { max-width: 715px; }
-.blog-prose {
-  width: 100%;
-  max-width: 705px;
-  margin-left: auto;
-  margin-right: auto;
-  font-size: 16px;
-  line-height: 1.9;
-  letter-spacing: 0;
-  font-kerning: normal;
+/* Research essays — a single, scoped reading system. No external dependencies. */
+.blog-heading { padding-bottom: 29px; }
+.blog-heading h1 { font-size: clamp(2.5rem, 4vw, 3.3rem); }
+.blog-heading .lede { max-width: 690px; }
+.blog-list { display: flex; flex-direction: column; gap: 0; }
+.blog-entry { display: grid; grid-template-columns: minmax(0,1fr) 178px; gap: 24px; align-items: center; border-bottom: 1px solid var(--line); padding: 31px 0; }
+.blog-entry:last-child { border-bottom: 0; }
+.blog-entry-content { min-width: 0; }
+.blog-entry h2 { font: 400 27px/1.28 var(--serif); margin: 8px 0 12px; letter-spacing: -.015em; }
+.blog-entry h2 a { color: var(--ink); }
+.blog-entry h2 a:hover { color: var(--blue); }
+.blog-entry-content > p:not(.blog-meta) { font-size: 14.2px; line-height: 1.72; margin-bottom: 14px; color: var(--body); }
+.blog-meta,.blog-post-meta { font: 730 10.5px/1.55 var(--sans); color: #59788a; text-transform: uppercase; letter-spacing: .085em; margin: 0 0 11px; }
+.blog-action { font-size: 13px; font-weight: 700; }
+.blog-index { color: #648a9f; font: 17px/1 var(--serif); }
+.blog-entry-img { display: block; overflow: hidden; border: 1px solid #dbe6eb; border-radius: 5px; background: #f8fafb; }
+.blog-entry-img img { display: block; width: 100%; height: auto; aspect-ratio: 960/440; object-fit: contain; }
+.blog-post { max-width: 770px; }
+.blog-post-back { display: inline-flex; align-items: center; font-size: 12.5px; font-weight: 700; margin-bottom: 27px; }
+.blog-post-header { padding-bottom: 27px; margin: 0 0 35px; border-bottom: 1px solid var(--line); }
+.blog-post-header h1 { font: 400 clamp(2.1rem,3.8vw,3.1rem)/1.17 var(--serif); letter-spacing: -.025em; margin: 0 0 17px; }
+.blog-post-deck { font: 400 17px/1.68 var(--sans); color: #4c6474; max-width: 710px; margin: 0; }
+.blog-prose { max-width: 720px; font: 400 16px/1.87 var(--sans); letter-spacing: 0; color: var(--body); }
+.blog-prose > p { text-align: justify; text-align-last: left; hyphens: auto; -webkit-hyphens: auto; overflow-wrap: break-word; margin-bottom: 23px; }
+.blog-prose h2 { text-align: left; margin: 42px 0 16px; font: 400 26px/1.32 var(--serif); letter-spacing: -.012em; color: var(--ink); }
+.blog-prose ul,.blog-prose ol { padding-left: 25px; margin: 0 0 24px; }
+.blog-prose li { line-height: 1.78; margin-bottom: 11px; }
+.blog-prose strong { font-weight: 700; }
+.blog-prose em { font-style: italic; }
+.blog-prose .blog-cite { display: inline; font-size: 12px; font-weight: 720; white-space: nowrap; }
+.research-figure { margin: 32px 0 35px; border: 1px solid #dbe5eb; border-radius: 6px; background: #fbfcfd; overflow: hidden; }
+.research-figure img { display: block; width: 100%; height: auto; aspect-ratio: 960/440; object-fit: contain; }
+.research-figure figcaption { font: 400 12.5px/1.65 var(--sans); color: #5e7787; padding: 13px 18px 17px; border-top: 1px solid #e3ebef; text-align: left; }
+.research-math { margin: 34px 0 36px; padding: 23px 18px 17px; border-top: 1px solid #bed3df; border-bottom: 1px solid #bed3df; max-width: 100%; background: transparent; overflow-x: auto; }
+.research-math math { display: block; width: max-content; max-width: none; margin: 0 auto 17px; font-family: "STIX Two Math","Cambria Math","Latin Modern Math",serif; font-size: 1.5rem; color: #163d55; }
+.research-math figcaption { margin: 0; font: 400 12.5px/1.7 var(--sans); color: #667d8b; text-align: left; }
+.blog-refs { border-top: 1px solid var(--line); padding-top: 25px; margin-top: 46px; }
+.blog-refs h2 { font: 400 24px/1.3 var(--serif); margin: 0 0 17px; }
+.blog-refs ol { padding-left: 23px; margin: 0; }
+.blog-refs li { margin: 0 0 14px; padding-left: 4px; font-size: 12.8px; line-height: 1.68; overflow-wrap: anywhere; }
+.blog-refs li:target { background: #eaf2f6; border-radius: 4px; }
+.blog-refs cite { font-style: italic; }
+.blog-next { display: flex; justify-content: space-between; gap: 18px; border-top: 1px solid var(--line); padding: 24px 0 40px; margin-top: 25px; }
+.blog-next a { font-size: 13px; font-weight: 700; }
+@media (max-width: 820px) {
+  .blog-entry { grid-template-columns: minmax(0,1fr) 135px; gap: 18px; }
+  .blog-entry h2 { font-size: 24px; }
 }
-.blog-prose > p,
-.blog-prose > ol > li,
-.blog-prose > ul > li {
-  text-align: justify;
-  text-align-last: left;
-  text-justify: inter-word;
-  -webkit-hyphens: auto;
-  hyphens: auto;
-  overflow-wrap: break-word;
-}
-.blog-prose > p { margin-bottom: 1.35em; }
-.blog-prose h2 {
-  text-align: left;
-  margin-top: 2.05em;
-  margin-bottom: .7em;
-  letter-spacing: -.01em;
-}
-.blog-prose .blog-steps p,
-.blog-visual figcaption,
-.math-typeset figcaption { text-align: left; hyphens: none; }
-.math-typeset {
-  position: relative;
-  text-align: center;
-  max-width: 100%;
-  margin: 31px 0 33px;
-  padding: 18px 24px 19px;
-  background: #fcfdfe;
-  border: 1px solid #d9e4eb;
-  border-left: 2px solid #638ca4;
-  border-radius: 4px;
-  box-shadow: none;
-  overflow-x: auto;
-  overflow-y: hidden;
-}
-.math-typeset .math-topline {
-  display: flex;
-  justify-content: space-between;
-  gap: 12px;
-  color: #668295;
-  font-size: 10px;
-  font-family: var(--sans);
-  font-weight: 730;
-  text-transform: uppercase;
-  letter-spacing: .085em;
-  line-height: 1.5;
-  margin-bottom: 18px;
-}
-.math-typeset math {
-  display: block;
-  width: max-content;
-  max-width: none;
-  min-width: 0;
-  margin: 0 auto 20px;
-  padding: 2px 0;
-  font-family: "Cambria Math", "STIX Two Math", "Latin Modern Math", serif;
-  font-size: 1.38rem;
-  line-height: 1.55;
-  color: #19394d;
-  text-align: center;
-}
-.math-typeset figcaption {
-  border-top: 1px solid #e1e9ed;
-  margin: 0;
-  padding-top: 12px;
-  font-size: 12.5px;
-  line-height: 1.65;
-  color: #607788;
-}
-.blog-visual { background: #fbfcfd; margin-top: 31px; margin-bottom: 34px; }
-.blog-visual figcaption { line-height: 1.65; }
-@media (max-width: 620px) {
+@media (max-width: 700px) {
+  .blog-entry { grid-template-columns: minmax(0,1fr); padding: 25px 0; gap: 15px; }
+  .blog-entry-img { max-width: 330px; }
+  .blog-post-header h1 { font-size: 35px; }
+  .blog-post-deck { font-size: 15.5px; }
   .blog-prose { font-size: 15.5px; line-height: 1.82; }
-  .blog-prose > p,
-  .blog-prose > ol > li,
-  .blog-prose > ul > li { text-align: left; hyphens: none; }
-  .math-typeset { padding: 14px 14px 17px; }
-  .math-typeset math { font-size: 1.13rem; }
-  .math-typeset .math-topline { font-size: 9px; margin-bottom: 15px; }
+  .blog-prose > p { text-align: left; hyphens: none; }
+  .blog-prose h2 { font-size: 24px; margin-top: 35px; }
+  .research-math { padding: 18px 10px; }
+  .research-math math { font-size: 1.23rem; }
+  .research-figure figcaption,.research-math figcaption { font-size: 12px; }
+  .blog-next { flex-direction: column; }
 }
+@media (prefers-reduced-motion: reduce) { .blog-entry-img img { transition: none; } }
 @media print {
-  .blog-prose > p,
-  .blog-prose > ol > li,
-  .blog-prose > ul > li { text-align: justify; hyphens: auto; }
-  .math-typeset { break-inside: avoid; box-shadow: none; }
-}
-
-
-/* Visual QA revision: clean editorial mathematics and justified academic prose. */
-.blog-prose { max-width: 704px; font-size: 16px; line-height: 1.82; letter-spacing: 0; }
-.blog-prose > p,
-.blog-prose > ul > li,
-.blog-prose > ol > li {
-  text-align: justify;
-  text-align-last: left;
-  text-justify: inter-word;
-  hyphens: manual;
-  overflow-wrap: break-word;
-  word-spacing: 0;
-}
-.blog-prose > p { margin-bottom: 22px; }
-.math-typeset {
-  max-width: 100%;
-  margin: 39px auto;
-  padding: 26px 12px 18px;
-  background: transparent;
-  border: 0;
-  border-top: 1px solid #c9dbe5;
-  border-bottom: 1px solid #c9dbe5;
-  border-radius: 0;
-  box-shadow: none;
-  text-align: center;
-  overflow-x: auto;
-}
-.math-typeset .math-topline { display: none; }
-.math-typeset math {
-  display: block;
-  width: max-content;
-  max-width: none;
-  min-width: 0;
-  margin: 0 auto 19px;
-  padding: 5px 0 0;
-  font-family: "STIX Two Math", "Cambria Math", "Latin Modern Math", serif;
-  font-size: 1.80rem;
-  line-height: 1.5;
-  color: #19394e;
-}
-.math-typeset figcaption {
-  max-width: 670px;
-  margin: 0 auto;
-  padding: 12px 0 0;
-  border: 0;
-  text-align: left;
-  font-size: 13px;
-  line-height: 1.65;
-  color: #617a89;
-}
-.blog-visual { background: #fcfdfd; border: 1px solid #dce6eb; }
-.blog-post-header { margin-bottom: 43px; }
-@media (max-width: 670px) {
-  .blog-prose > p,
-  .blog-prose > ul > li,
-  .blog-prose > ol > li { text-align: left; hyphens: none; }
-  .math-typeset { padding: 23px 8px 15px; }
-  .math-typeset math { font-size: 1.35rem; }
-  .math-typeset figcaption { font-size: 12px; }
+  .blog-prose > p { text-align: justify; }
+  .research-figure,.research-math { break-inside: avoid; }
+  .blog-post-back,.blog-next { display: none; }
 }
