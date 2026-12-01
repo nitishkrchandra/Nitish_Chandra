@@ -29,3 +29,13 @@
 .blog-next{display:flex;justify-content:space-between;gap:18px;border-top:1px solid var(--line);margin-top:25px;padding:22px 0 36px}
 @media(max-width:700px){.blog-prose{font-size:17px;line-height:1.72}.blog-prose>p{text-align:left;hyphens:none}.blog-post-header h1{font-size:32px}.blog-prose h2{font-size:21px}.editorial-equation math{font-size:1.08rem}.editorial-equation{padding:10px 3px}.editorial-figure figcaption,.editorial-equation figcaption{font-size:12px}.blog-next{flex-direction:column}}
 @media print{.blog-prose>p{text-align:justify}.editorial-figure,.editorial-equation{break-inside:avoid}.blog-post-back,.blog-next{display:none}}
+
+/* Final editorial accessibility and scientific figure polish. */
+.blog-post .inline-math {font-family:math,Georgia,serif;white-space:nowrap}
+.blog-post .editorial-equation {padding:18px 8px 15px}
+.blog-post .editorial-equation math {font-size:1.42rem;line-height:normal;max-width:none}
+.blog-post .editorial-figure img {border:0}
+.blog-post .editorial-figure figcaption {padding-top:10px;border-top:1px solid #dbe5eb}
+.blog-refs li {scroll-margin-top:20px}
+.blog-refs .ref-title {font-weight:550}
+@media(max-width:700px){.blog-post .editorial-equation math{font-size:1.14rem}.blog-post .editorial-equation{padding:12px 4px}.blog-post .editorial-figure img{min-width:0}.blog-post .editorial-figure{overflow-x:auto}}
