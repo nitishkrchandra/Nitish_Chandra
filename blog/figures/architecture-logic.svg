@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" role="img" aria-labelledby="title desc"><title id="title">Modules, a quantum network and the logical layer</title><desc id="desc">Conceptual distributed FTQC architecture showing two encoded modules and an entanglement service.</desc><defs><style>text{font-family:Arial,Helvetica,sans-serif}.h{fill:#1d3e52;font-size:23px;font-weight:700}.t{fill:#294d61;font-size:18px;font-weight:600}.s{fill:#5e7889;font-size:15px}.sm{fill:#5e7889;font-size:13px}.card{fill:#ffffff;stroke:#bbd0db;stroke-width:2}.blue{fill:#eaf2f6;stroke:#98bacb;stroke-width:2}.green{fill:#e9f5f2;stroke:#8cb9ad;stroke-width:2}.warm{fill:#fbf1eb;stroke:#d6a18b;stroke-width:2}.link{fill:none;stroke:#6093a7;stroke-width:3}.remote{fill:none;stroke:#b87c69;stroke-width:3;stroke-dasharray:9 7}.dot{fill:#5c92a5}.warmdot{fill:#bf836c}.round{stroke-linecap:round;stroke-linejoin:round}</style></defs><rect x="0" y="0" width="960" height="440" rx="16" fill="#f8fafb"/>
+<text x="38" y="53" class="h">One logical computation, several physical modules</text>
+<rect x="38" y="91" width="302" height="237" rx="15" class="blue"/>
+<rect x="620" y="91" width="302" height="237" rx="15" class="green"/>
+<text x="65" y="129" class="t">QPU A</text><text x="647" y="129" class="t">QPU B</text>
+<text x="65" y="156" class="s">Encoded data + local checks</text><text x="647" y="156" class="s">Encoded data + local checks</text>
+<g class="round"><rect x="68" y="188" width="244" height="70" rx="10" class="card"/><rect x="648" y="188" width="244" height="70" rx="10" class="card"/></g>
+<circle cx="102" cy="223" r="12" class="dot"/><circle cx="154" cy="223" r="12" class="dot"/><circle cx="206" cy="223" r="12" class="dot"/><circle cx="258" cy="223" r="12" class="dot"/>
+<circle cx="682" cy="223" r="12" class="dot"/><circle cx="734" cy="223" r="12" class="dot"/><circle cx="786" cy="223" r="12" class="dot"/><circle cx="838" cy="223" r="12" class="dot"/>
+<rect x="394" y="167" width="172" height="94" rx="13" class="warm"/>
+<text x="480" y="201" class="t" text-anchor="middle">Entanglement</text><text x="480" y="224" class="t" text-anchor="middle">service</text>
+<path d="M340 214 H394 M566 214 H620" class="remote"/>
+<text x="480" y="138" class="sm" text-anchor="middle">Bell pairs · heralding · delay</text>
+<text x="190" y="289" class="sm" text-anchor="middle">Local gates and memory noise</text><text x="771" y="289" class="sm" text-anchor="middle">Local gates and memory noise</text>
+<rect x="38" y="354" width="884" height="56" rx="10" fill="#e9f0f4"/>
+<text x="480" y="386" class="t" text-anchor="middle">Code &amp; logical gates   →   placement &amp; schedule   →   decoded reliability</text></svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" role="img" aria-labelledby="title desc"><title id="title">Local and nonlocal stabilizer interactions</title><desc id="desc">Illustrative mapping of a sparse check graph onto two quantum processors, with remote check interactions.</desc><defs><style>text{font-family:Arial,Helvetica,sans-serif}.h{fill:#1d3e52;font-size:23px;font-weight:700}.t{fill:#294d61;font-size:18px;font-weight:600}.s{fill:#5e7889;font-size:15px}.sm{fill:#5e7889;font-size:13px}.card{fill:#ffffff;stroke:#bbd0db;stroke-width:2}.blue{fill:#eaf2f6;stroke:#98bacb;stroke-width:2}.green{fill:#e9f5f2;stroke:#8cb9ad;stroke-width:2}.warm{fill:#fbf1eb;stroke:#d6a18b;stroke-width:2}.link{fill:none;stroke:#6093a7;stroke-width:3}.remote{fill:none;stroke:#b87c69;stroke-width:3;stroke-dasharray:9 7}.dot{fill:#5c92a5}.warmdot{fill:#bf836c}.round{stroke-linecap:round;stroke-linejoin:round}</style></defs><rect x="0" y="0" width="960" height="440" rx="16" fill="#f8fafb"/>
+<text x="38" y="54" class="h">A code's check graph is not its hardware circuit</text>
+<rect x="38" y="90" width="398" height="272" rx="13" class="blue"/><rect x="524" y="90" width="398" height="272" rx="13" class="green"/>
+<text x="67" y="125" class="t">QPU A</text><text x="553" y="125" class="t">QPU B</text>
+<circle cx="105" cy="222" r="14" class="dot"/><circle cx="175" cy="222" r="14" class="dot"/><circle cx="245" cy="222" r="14" class="dot"/><circle cx="315" cy="222" r="14" class="dot"/><circle cx="595" cy="222" r="14" class="dot"/><circle cx="665" cy="222" r="14" class="dot"/><circle cx="735" cy="222" r="14" class="dot"/><circle cx="805" cy="222" r="14" class="dot"/>
+<rect x="145" y="151" width="22" height="22" rx="4" class="warm"/><rect x="274" y="151" width="22" height="22" rx="4" class="warm"/><rect x="638" y="151" width="22" height="22" rx="4" class="warm"/><rect x="768" y="151" width="22" height="22" rx="4" class="warm"/>
+<g class="link"><path d="M156 173 L105 208 M156 173 L175 208 M285 173 L245 208 M285 173 L315 208"/><path d="M649 173 L595 208 M649 173 L665 208 M779 173 L735 208 M779 173 L805 208"/></g>
+<path d="M285 162 C375 111 480 111 649 162" class="remote"/>
+<text x="480" y="117" class="sm" text-anchor="middle">Cross-module check interaction</text>
+<path d="M480 88 V367" stroke="#d7a390" stroke-dasharray="5 7" stroke-width="2"/>
+<text x="67" y="314" class="s">Data (circles) · check ancillas (squares)</text>
+<rect x="38" y="380" width="884" height="42" rx="7" fill="#eaf0f4"/>
+<text x="480" y="406" class="sm" text-anchor="middle">A remote graph edge must be realized by a specific measurement protocol; edge count ≠ Bell-pair count.</text></svg>
